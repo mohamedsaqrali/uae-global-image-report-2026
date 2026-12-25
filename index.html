@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تقرير استراتيجي شامل: صورة دولة الإمارات العربية المتحدة في عيون العالم (2015–2026)</title>
+  <meta name="description" content="تحليل متعدد الأبعاد لصورة دولة الإمارات في الصحافة العالمية (يميناً ويساراً)، الكتّاب والتحقيقات، مراكز الفكر، المجتمع المدني، ومنظومة الأمم المتحدة ومحاكم العدل حتى نهاية 2026." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --accent: #0f4c81;
+      --accent-soft: #e0f2fe;
+      --pos: #15803d;
+      --pos-bg: #dcfce7;
+      --neg: #b91c1c;
+      --neg-bg: #fee2e2;
+      --mix: #a16207;
+      --mix-bg: #fef9c3;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+
+    html.dark {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --border: #263248;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: #0c4a6e;
+      --pos: #4ade80;
+      --pos-bg: rgba(21, 128, 61, 0.2);
+      --neg: #f87171;
+      --neg-bg: rgba(185, 28, 28, 0.22);
+      --mix: #facc15;
+      --mix-bg: rgba(161, 98, 7, 0.22);
+      --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.85;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 0.45rem 0.85rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .btn:hover {
+      background: var(--surface-alt);
+      border-color: var(--accent);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    html.dark .btn-primary {
+      color: #0b1120;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      background: var(--accent);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0b2545 0%, #0f4c81 55%, #163a5f 100%);
+      color: #ffffff;
+      padding: 3.25rem 1.25rem 2.75rem;
+      border-bottom: 4px solid #c9a227;
+    }
+
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      margin-bottom: 1rem;
+      letter-spacing: 0.01em;
+    }
+
+    .hero h1 {
+      margin: 0 0 0.85rem;
+      font-size: clamp(1.6rem, 3.2vw, 2.45rem);
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    .hero p.subtitle {
+      margin: 0 0 1.4rem;
+      font-size: 1.05rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 860px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.8);
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      padding-top: 1rem;
+    }
+
+    .layout {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 4.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem 1.1rem;
+      box-shadow: var(--shadow);
+    }
+
+    .toc h2 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin: 0 0 0.75rem;
+      color: var(--accent);
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .toc ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .toc a {
+      display: block;
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      padding: 0.3rem 0.5rem;
+      border-radius: 6px;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .toc a:hover {
+      background: var(--surface-alt);
+      color: var(--accent);
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+      min-width: 0;
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem 1.85rem;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 4.75rem;
+    }
+
+    section.card h2 {
+      margin: 0 0 1rem;
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: var(--accent);
+      padding-bottom: 0.65rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    section.card h3 {
+      margin: 1.5rem 0 0.75rem;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    section.card p {
+      margin: 0 0 0.9rem;
+    }
+
+    section.card ul, section.card ol {
+      margin: 0.5rem 0 1rem;
+      padding-right: 1.35rem;
+    }
+
+    section.card li {
+      margin-bottom: 0.55rem;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 0.9rem;
+      margin: 1.25rem 0 1.4rem;
+    }
+
+    .kpi {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.95rem 1rem;
+      border-right: 4px solid var(--accent);
+    }
+
+    .kpi.pos { border-right-color: var(--pos); }
+    .kpi.neg { border-right-color: var(--neg); }
+
+    .kpi-value {
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 0.25rem;
+    }
+
+    .kpi.pos .kpi-value { color: var(--pos); }
+    .kpi.neg .kpi-value { color: var(--neg); }
+
+    .kpi-label {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .split-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 1.25rem 0 0.5rem;
+    }
+
+    .split-box {
+      border-radius: 10px;
+      padding: 1.15rem 1.25rem;
+      border: 1px solid var(--border);
+    }
+
+    .split-box.pos {
+      background: var(--pos-bg);
+      border-color: color-mix(in srgb, var(--pos) 35%, transparent);
+    }
+
+    .split-box.neg {
+      background: var(--neg-bg);
+      border-color: color-mix(in srgb, var(--neg) 35%, transparent);
+    }
+
+    .split-box h4 {
+      margin: 0 0 0.6rem;
+      font-size: 0.98rem;
+      font-weight: 700;
+    }
+
+    .split-box.pos h4 { color: var(--pos); }
+    .split-box.neg h4 { color: var(--neg); }
+
+    .split-box ul {
+      margin: 0;
+      padding-right: 1.2rem;
+      font-size: 0.92rem;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 1rem 0 1.25rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      min-width: 680px;
+    }
+
+    th, td {
+      padding: 0.8rem 0.9rem;
+      text-align: right;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border);
+    }
+
+    thead th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr:hover {
+      background: color-mix(in srgb, var(--surface-alt) 55%, transparent);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .tag-pos { background: var(--pos-bg); color: var(--pos); }
+    .tag-neg { background: var(--neg-bg); color: var(--neg); }
+    .tag-mix { background: var(--mix-bg); color: var(--mix); }
+
+    .callout {
+      background: var(--surface-alt);
+      border-right: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      margin: 1.15rem 0;
+      font-size: 0.94rem;
+    }
+
+    .timeline {
+      position: relative;
+      padding-right: 1.5rem;
+      border-right: 2px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      margin: 1rem 0;
+    }
+
+    .timeline-item {
+      position: relative;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem 1.1rem;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      right: -1.92rem;
+      top: 1.15rem;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--surface);
+    }
+
+    .timeline-year {
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 0.92rem;
+      margin-bottom: 0.25rem;
+    }
+
+    footer {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 920px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+      .toc {
+        position: static;
+      }
+      .split-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      section.card {
+        padding: 1.25rem 1.1rem;
+      }
+      .hero {
+        padding: 2.25rem 1rem 2rem;
+      }
+    }
+
+    @media print {
+      .topbar, .toc {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 11pt;
+      }
+      .layout {
+        display: block;
+        padding: 0;
+        max-width: 100%;
+      }
+      section.card {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+        break-inside: avoid;
+        margin-bottom: 1rem;
+      }
+      .hero {
+        background: #0f4c81 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">تقرير السمعة الدولية للإمارات • نسخة ديسمبر 2026</div>
+      <div class="actions">
+        <button class="btn" id="copyLinkBtn" type="button">نسخ رابط التقرير</button>
+        <button class="btn" id="themeBtn" type="button">الوضع الداكن</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">طباعة / حفظ PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-badge">تقرير استراتيجي شامل • 2015–2026</span>
+      <h1>صورة دولة الإمارات العربية المتحدة في عيون العالم</h1>
+      <p class="subtitle">
+        تحليل متعدد الأبعاد: الصحافة العالمية (يميناً ويساراً) • الكتّاب والتحقيقات الاستقصائية • مراكز الفكر العالمية • منظمات المجتمع المدني • منظومة الأمم المتحدة ومحاكم العدل الدولية وحقوق الإنسان
+      </p>
+      <div class="hero-meta">
+        <span><strong>التحديث:</strong> ديسمبر 2026</span>
+        <span><strong>المنهجية:</strong> تحليل إعلامي–مؤسسي مقارن للخط التحريري والتحولات الزمنية ومؤشرات القوة الناعمة الدولية</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="layout">
+    <nav class="toc" aria-label="فهرس التقرير">
+      <h2>فهرس المحتويات</h2>
+      <ul>
+        <li><a href="#summary">ملخص تنفيذي: الانفصام الصارخ</a></li>
+        <li><a href="#sec1">أولاً: القاعدة المنهجية للصحافة</a></li>
+        <li><a href="#sec2">ثانياً: الصحافة الأمريكية والبريطانية</a></li>
+        <li><a href="#sec3">ثالثاً: الصحافة في بقية قارات العالم</a></li>
+        <li><a href="#sec4">رابعاً: المحطات السبع للتحول السلبي</a></li>
+        <li><a href="#sec5">خامساً: أخطر 5 تحقيقات استقصائية</a></li>
+        <li><a href="#sec6">سادساً: تصنيف الكتّاب (سلباً وإيجاباً)</a></li>
+        <li><a href="#sec7">سابعاً: مراكز الفكر العالمية</a></li>
+        <li><a href="#sec8">ثامناً: منظمات المجتمع المدني</a></li>
+        <li><a href="#sec9">تاسعاً: الأمم المتحدة ومحاكم العدل</a></li>
+        <li><a href="#sec10">عاشراً: انعكاس الصورة والخاتمة</a></li>
+      </ul>
+    </nav>
+
+    <main class="content">
+
+      <!-- Executive Summary -->
+      <section class="card" id="summary">
+        <h2>ملخص تنفيذي: ظاهرة «الانفصام الصارخ» في الصورة العالمية</h2>
+        <p>
+          تُقدّم دولة الإمارات العربية المتحدة في عام <strong>2026</strong> واحدة من أكثر الحالات فرادةً وتعقيداً في دراسة السمعة الدولية للدول؛ إذ تعيش ما يمكن تسميته بظاهرة <strong>«الانفصام الصارخ» (The Sharp Split)</strong> بين تفوّق استثنائي في الجاذبية الاقتصادية والحياتية والعمل الإنساني، وتآكل متصاعد في الصورة السياسية والحقوقية لدى النخب الغربية وبعض دوائر الصراع الإقليمي.
+        </p>
+
+        <div class="kpi-grid">
+          <div class="kpi pos">
+            <div class="kpi-value">المركز 10 عالمياً</div>
+            <div class="kpi-label">مؤشر القوة الناعمة العالمي 2026 (Brand Finance) للعام الرابع توالياً</div>
+          </div>
+          <div class="kpi pos">
+            <div class="kpi-value">الأولى عالمياً (96%)</div>
+            <div class="kpi-label">مؤشر الأمان العالمي 2026 (Gallup) بالمشاركة مع سنغافورة</div>
+          </div>
+          <div class="kpi pos">
+            <div class="kpi-value">المركز 5 عالمياً</div>
+            <div class="kpi-label">مؤشر الحكومة الإلكترونية للأمم المتحدة 2026 (والمرتبة 25 في الابتكار WIPO)</div>
+          </div>
+          <div class="kpi neg">
+            <div class="kpi-value">~160 من 180</div>
+            <div class="kpi-label">مؤشر حرية الصحافة العالمي (RSF) وتصنيف الفضاء المدني «مغلق»</div>
+          </div>
+        </div>
+
+        <div class="split-grid">
+          <div class="split-box pos">
+            <h4>المسار الإيجابي (الدرع الاقتصادي والحياتي)</h4>
+            <ul>
+              <li>تفوّق كاسح في الصحافة الاقتصادية وصحافة آسيا وروسيا ودوائر المال والذكاء الاصطناعي.</li>
+              <li>صدارة عالمية في الأمان، الحكومة الرقمية، جودة الحياة، وطموح الشباب العربي والآسيوي.</li>
+              <li>شراكة استراتيجية ذهبية مع الوكالات الأممية الإنسانية والإنمائية والتقنية.</li>
+              <li>إشادة قوية من مراكز الفكر البراغماتية ومنتديات الأعمال والخير العالمية.</li>
+            </ul>
+          </div>
+          <div class="split-box neg">
+            <h4>المسار السلبي (التدقيق الجيوسياسي والحقوقي)</h4>
+            <ul>
+              <li>موجة تحقيقات استقصائية عابرة للحدود في <em>NYT</em> و<em>Guardian</em> و<em>Mediapart</em> و<em>Reuters</em> و<em>OCCRP</em>.</li>
+              <li>نقد متواصل من <em>HRW</em> و<em>Amnesty</em> ولجان خبراء الأمم المتحدة والمقررين الخاصين.</li>
+              <li>تصاعد ملفات السودان (2023–2026)، أسرار أبوظبي في أوروبا، والحريات الداخلية (<em>UAE84</em>).</li>
+              <li>انحسار الحصانة التقليدية لدى اليمين البريطاني بعد أزمة صفقة <em>التليغراف</em> (2023–2026).</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1 -->
+      <section class="card" id="sec1">
+        <h2>أولاً: القاعدة المنهجية لفهم الصحافة الأنجلو-أمريكية والعالمية</h2>
+        <p>قبل قراءة خريطة الصحف الكبرى، لا بد من التمييز بين مستويين أساسيين في عمل المؤسسات الإعلامية الدولية:</p>
+        <ol>
+          <li><strong>غرفة الأخبار الاستقصائية مقابل صفحات الرأي:</strong> قد تنشر الصحيفة الواحدة (مثل <em>نيويورك تايمز</em> أو <em>وول ستريت جورنال</em>) عمود رأي يُشيد بالنموذج الاقتصادي الإماراتي والاتفاقات الإبراهيمية، وبجانبه تحقيقاً استقصائياً حاداً ضد دورها الإقليمي أو المالي.</li>
+          <li><strong>الاقتصاد والتقنية مقابل السياسة والحقوق:</strong> تحظى الإمارات غالباً بتغطية إيجابية أو منبهرة في ملفات الصناديق السيادية، الذكاء الاصطناعي، الطيران، والسياحة؛ بينما تتركز السلبية الحادة في ملفات الحروب الإقليمية، حقوق الإنسان، المناخ، والنفوذ السياسي.</li>
+        </ol>
+      </section>
+
+      <!-- Section 2 -->
+      <section class="card" id="sec2">
+        <h2>ثانياً: خريطة الصحافة الأمريكية والبريطانية (يميناً ويساراً) وكتّابها</h2>
+
+        <h3>1. كبرى الصحف الأمريكية</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>الصحيفة / المنصة</th>
+                <th>التوجه السياسي</th>
+                <th>التوجه العام تجاه الإمارات</th>
+                <th>أبرز الأصوات (إيجاباً / براغماتياً)</th>
+                <th>أبرز الأصوات والتغطيات (سلباً / نقداً)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>The Wall Street Journal (WSJ)</strong></td>
+                <td>يمين وسطي (رأي محافظ بشدة)</td>
+                <td><span class="tag tag-mix">مزدوجة</span> إيجابية في الرأي والاقتصاد والاتفاقات الإبراهيمية، حادة في الاستقصاء حول الصين وروسيا والسودان.</td>
+                <td><strong>هيئة التحرير (Editorial Board)</strong>، <strong>والتر راسل ميد (Walter Russell Mead)</strong>.</td>
+                <td><strong>فريق التحقيقات</strong> (سمر سعيد، بينوا فوكون وآخرون): العقوبات الروسية، G42/الصين، السودان، واستثمارات الكريبتو المرتبطة بعائلة ترامب (2025–2026).</td>
+              </tr>
+              <tr>
+                <td><strong>The New York Times (NYT)</strong></td>
+                <td>يسار وسطي / ليبرالي مؤسسي</td>
+                <td><span class="tag tag-neg">مالت بقوة للسلبية منذ 2023</span> دولة حديثة اقتصادياً لكنها سلطوية وذات تدخلات خارجية مثيرة للجدل.</td>
+                <td><strong>توماس فريدمان (Thomas Friedman)</strong>، <strong>بريت ستيفنز (Bret Stephens)</strong>.</td>
+                <td><strong>ديكلان والش (Declan Walsh)</strong> (فاز بـ <strong>بوليتزر 2025</strong> عن تحقيقاته في السودان/تشاد)، وسابقاً <strong>ديفيد كيركباتريك</strong> و<strong>مارك مازيتي</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong>The Washington Post (WaPo)</strong></td>
+                <td>يسار وسطي / ليبرالي</td>
+                <td><span class="tag tag-neg">نقدية سياسياً</span> تركز على السياسة الخارجية وحقوق الإنسان مع مساحات تحليلية واقعية.</td>
+                <td><strong>ديفيد إغناتيوس (David Ignatius)</strong> (وصف تحولها من «إسبرطة الصغيرة» إلى «سنغافورة الصغيرة»).</td>
+                <td><strong>هيئة التحرير</strong>، <strong>إيشان ثارور (Ishaan Tharoor)</strong>، وفريق التحقيقات الدولية في ملفات تسليح السودان (2024–2026).</td>
+              </tr>
+              <tr>
+                <td><strong>New York Post / Washington Examiner / National Review</strong></td>
+                <td>يمين محافظ / محافظون جدد</td>
+                <td><span class="tag tag-pos">إيجابية غالباً</span> حليف استراتيجي موثوق ضد إيران والإسلام السياسي وشريك في السلام الإقليمي.</td>
+                <td><strong>إيلي ليك (Eli Lake)</strong> ومعلقو اليمين الداعمون للاتفاقات الإبراهيمية.</td>
+                <td>نقد ظرفي محدود يظهر فقط عند ملفات <strong>الصين والتقنية الحساسة</strong> أو اللوبي الأجنبي.</td>
+              </tr>
+              <tr>
+                <td><strong>The Intercept / The Nation / Responsible Statecraft</strong></td>
+                <td>يسار تقدمي / مناهض للتدخلات</td>
+                <td><span class="tag tag-neg">سلبية بشكل شبه دائم</span> ترفض صفقات السلاح وتنتقد الاتفاقات الإبراهيمية واللوبيات والحقوق.</td>
+                <td>شبه معدومة.</td>
+                <td>صحفيون استقصائيون وباحثون يركزون على اللوبي الإماراتي، اليمن، السودان، وحقوق الإنسان.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>2. كبرى الصحف البريطانية</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>الصحيفة / المنصة</th>
+                <th>التوجه السياسي</th>
+                <th>التوجه العام تجاه الإمارات</th>
+                <th>أبرز الأصوات (إيجاباً / براغماتياً)</th>
+                <th>أبرز الأصوات والتغطيات (سلباً / نقداً)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>The Daily Telegraph</strong> و <strong>The Spectator</strong></td>
+                <td>يمين محافظ</td>
+                <td><span class="tag tag-mix">انقلاب تاريخي (2023–2026)</span> كانت الأكثر وداً للإمارات في بريطانيا، ثم انقلبت بشدة بسبب صفقة الاستحواذ.</td>
+                <td><strong>كون كوغلين (Con Coughlin)</strong> (محرر الدفاع والسياسة الخارجية، داعم قوي للشراكة مع أبوظبي).</td>
+                <td><strong>تشارلز مور (Charles Moore)</strong> و<strong>فريزر نيلسون (Fraser Nelson)</strong> قادا حملة شرسة ضد صفقة <strong>RedBird IMI</strong>، وتجدد الهجوم بعد تقارير <strong>Ofcom</strong> (أكتوبر 2026).</td>
+              </tr>
+              <tr>
+                <td><strong>The Times &amp; The Sunday Times</strong></td>
+                <td>يمين وسطي / مؤسسي</td>
+                <td><span class="tag tag-mix">براغماتية تشددت مؤخراً</span> إيجابية في المال والسياحة، ناقدة في القضاء البريطاني والسياسة الخارجية.</td>
+                <td>كتّاب الأعمال والسياحة والعقار.</td>
+                <td>افتتاحيات وتغطيات حول محاكم لندن (الأميرة لطيفة/هيا)، صفقة التليغراف، والتوتر الدبلوماسي البريطاني–الإماراتي بشأن السودان (2025–2026).</td>
+              </tr>
+              <tr>
+                <td><strong>Daily Mail</strong></td>
+                <td>يمين شعبوي</td>
+                <td><span class="tag tag-pos">إيجابية في نمط الحياة</span> وتربط شركتها الأم <strong>DMGT</strong> مصالح تجارية ضخمة بالفعاليات والمعارض في الإمارات.</td>
+                <td>كتّاب اللايف ستايل والأعمال والمجتمع.</td>
+                <td>تغطية شعبوية سلبية متقطعة لقضايا البريطانيين الفردية في دبي أو القضايا العائلية المثيرة في محاكم لندن.</td>
+              </tr>
+              <tr>
+                <td><strong>Financial Times (FT)</strong> و <strong>The Economist</strong></td>
+                <td>وسط ليبرالي اقتصادي</td>
+                <td><span class="tag tag-mix">أدق تقييم مزدوج ومؤثر</span> إشادة عالية بالصناديق السيادية والذكاء الاصطناعي مقابل نقد تحليلي بارد وحاد سياسياً.</td>
+                <td>تغطيات الأسواق، البنوك، التكنولوجيا، والمتاحف.</td>
+                <td><strong>أندرو إنجلاند (Andrew England)</strong> و<strong>سيميون كير (Simeon Kerr)</strong> في <em>FT</em> (العقوبات الروسية، السودان، التليغراف، والتنافس الخليجي).</td>
+              </tr>
+              <tr>
+                <td><strong>The Guardian</strong> و <strong>The Observer</strong></td>
+                <td>يسار وسطي / تقدمي</td>
+                <td><span class="tag tag-neg">الأكثر انتقاداً واستمرارية</span> هجوم منتظم في ملفات السودان، المناخ، الحقوق، والغسيل الرياضي.</td>
+                <td>شبه معدومة في السياسة.</td>
+                <td><strong>نسرين مالك (Nesrine Malik)</strong> (الأشرس في الرأي)، <strong>باتريك وينتور (Patrick Wintour)</strong>، <strong>داميان كارينغتون (Damian Carrington)</strong>، <strong>أوين جونز</strong>، و<strong>سيمون تيسدال</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong>Middle East Eye (MEE)</strong></td>
+                <td>منصة بريطانية رقمية نقدية</td>
+                <td><span class="tag tag-neg">خصم تحريري شرس ودائم</span> تغطية يومية هجومية ضد سياسات أبوظبي الإقليمية ونفوذها في بريطانيا.</td>
+                <td>معدومة.</td>
+                <td><strong>ديفيد هيرست (David Hearst)</strong> (رئيس التحرير وكاتب الغارديان سابقاً) و<strong>بيتر أوبورن (Peter Oborne)</strong>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 3 -->
+      <section class="card" id="sec3">
+        <h2>ثالثاً: خريطة الصحافة العالمية في بقية القارات والأقاليم</h2>
+
+        <h3>1. أوروبا القارية</h3>
+        <ul>
+          <li><strong>فرنسا:</strong> اليمين والاقتصاد (<em>Le Figaro</em> و<em>Les Échos</em> — وأبرز كتّابه الواقعيين <strong>جورج مالبرونو Georges Malbrunot</strong>) إيجابي وبراغماتي تاريخياً بسبب صفقات <em>رافال</em> والقاعدة العسكرية واللوفر ومكافحة الإسلام السياسي. في المقابل، تحوّلت <em>Le Monde</em> (بقيادة مراسلين مثل <strong>بنجامين بارت</strong> و<strong>هيلين سالون</strong>) للنقد الحاد في ملفات اليمن والسودان؛ بينما تمثل <em>Mediapart</em> (عبر المحققَين <strong>يان فيليبين Yann Philippin</strong> و<strong>أنتون روجيه Antton Rouget</strong>) و<em>Libération</em> و<em>Orient XXI</em> <strong>أشرس منصات أوروبا كلها</strong> بعد تفجير تسريبات <em>Abu Dhabi Secrets</em> (2023–2026).</li>
+          <li><strong>ألمانيا وسويسرا والنمسا وبلجيكا:</strong> الصحافة الاقتصادية الألمانية (<em>FAZ</em> و<em>Handelsblatt</em>) إيجابية تجاه الطاقة والهيدروجين وخطط الاستثمار الإماراتي الكبرى في ألمانيا (40 مليار يورو في 2026). أما اليسار الوسطي والاستقصائي (<em>Der Spiegel</em>، <em>Süddeutsche Zeitung</em>، <em>Le Soir</em>، <em>Le Temps</em>، <em>Falter</em>، والصحفي النمساوي <strong>عمران فيروز Emran Feroz</strong>) فانقلب بحدة منذ <strong>يوليو 2023</strong> بسبب قضية <em>Alp Services / Abu Dhabi Secrets</em> وتصاعدت تغطياته السلبية في ملف السودان ومحكمة العدل الدولية (2025–2026).</li>
+          <li><strong>إيطاليا والدول الإسكندنافية:</strong> إيطاليا (<em>Corriere della Sera</em>، <em>Il Sole 24 Ore</em>) إيجابية وبراغماتية جداً بفضل الطاقة والذكاء الاصطناعي و«خطة ماتي» في أفريقيا (مع نقد يساري في <em>La Repubblica</em>). أما صحف الشمال الأوروبي (<em>Aftenposten</em>، <em>Dagens Nyheter</em>، و<em>E24</em> النرويجية شريكة <em>Dubai Unlocked</em>) فتميل بوضوح للسلبية الحقوقية والمناخية.</li>
+        </ul>
+
+        <h3>2. آسيا الكبرى وروسيا («قلعة الصورة الإيجابية»)</h3>
+        <ul>
+          <li><strong>الهند (<em>Times of India</em>، <em>Hindustan Times</em>، <em>Indian Express</em>، <em>Mint</em>، <em>The Hindu</em>):</strong> من أكثر صحافات العالم إيجابية وإجماعاً تجاه الإمارات (الجالية الهندية ~4 ملايين، اتفاقية <strong>CEPA</strong>، الممر الاقتصادي <strong>IMEC</strong>، شراكة <strong>BRICS 2026</strong>). النقد هامشي ومحصور في منصات يسارية رقمية (<em>The Wire</em>، <em>Scroll.in</em>).</li>
+          <li><strong>الصين (<em>Xinhua</em>، <em>People's Daily</em>، <em>Global Times</em>، <em>China Daily</em>):</strong> إيجابية جداً وممنهجة (شريك محوري في «الحزام والطريق» و<strong>BRICS</strong> ورمز للاستقلالية عن الهيمنة الأمريكية)، مع تحفظ عابر في <em>SCMP</em> (هونغ كونغ) عند فك ارتباط شركات مثل G42 بالتقنية الصينية استجابة لواشنطن.</li>
+          <li><strong>اليابان وكوريا الجنوبية (<em>Nikkei Asia</em>، <em>Japan Times</em>، <em>Chosun Ilbo</em>، <em>Korea JoongAng Daily</em>):</strong> تغطية إيجابية اقتصادية وتقنية بحتة (الطاقة، محطة براكة النووية، الدفاع الجوي الكوري، الفضاء، والذكاء الاصطناعي).</li>
+          <li><strong>روسيا وأوراسيا (<em>TASS</em>، <em>RT</em>، <em>Kommersant</em>، <em>Vedomosti</em>، <em>RBC</em>):</strong> إيجابية للغاية منذ 2022 حتى 2026 (تجارة قياسية تتجاوز 14 مليار دولار، دخول اتفاقية الشراكة مع الاتحاد الاقتصادي الأوراسي <strong>EAEU</strong> حيز التنفيذ في أكتوبر 2026، والوساطة في تبادل الأسرى). النقد الوحيد يظهر في صحف الأعمال الروسية عند تشديد البنوك الإماراتية القيود على التحويلات خوفاً من العقوبات الثانوية الأمريكية.</li>
+        </ul>
+
+        <h3>3. الشرق الأوسط وتركيا وإسرائيل وإيران</h3>
+        <ul>
+          <li><strong>تركيا (أكبر انقلاب إعلامي 180 درجة):</strong> انتقلت صحافتها الحكومية (<em>Yeni Şafak</em>، <em>Daily Sabah</em> وكتّاب مثل إبراهيم قراغول سابقاً) من <strong>أشرس هجوم عالمي (2013–2020)</strong> إلى <strong>الاحتفاء الاقتصادي والدفاعي (أواخر 2021–2026)</strong> بعد المصالحة؛ بينما تنتقد صحف المعارضة (<em>Sözcü</em>، <em>Cumhuriyet</em>) بيع الأصول التركية للخليج.</li>
+          <li><strong>إسرائيل:</strong> اليمين والوسط (<em>Israel Hayom</em>، <em>Jerusalem Post</em>، <em>Times of Israel</em>) إيجابي جداً لصمود الاتفاقات الإبراهيمية؛ بينما اليسار (<em>Haaretz</em> عبر <strong>تسفي بارئيل Zvi Bar'el</strong> و<strong>أنشيل بفيفر Anshel Pfeffer</strong>) نقدي ومتشكك في تجاهل القضية الفلسطينية وسجل الحريات.</li>
+          <li><strong>إيران:</strong> الصحف الأصولية (<em>Kayhan</em>، <em>Tasnim</em>، <em>Nournews</em>) شرسة وعدائية عند أي تصعيد أو تقارب إماراتي–إسرائيلي أو إثارة لملف الجزر الثلاث؛ بينما الصحافة الإصلاحية والاقتصادية أكثر هدوءاً لاعتماد التجارة الإيرانية على دبي.</li>
+          <li><strong>العالم العربي:</strong> انقسام حاد بين صحافة حليفة وإيجابية (مصر، الأردن، البحرين، معظم صحافة المغرب، والشبكة الإعلامية الإماراتية)، وصحافة متغيرة/تنافسية (قطر <em>الجزيرة</em>/<em>العربي الجديد</em> التي هدأت هجومها المباشر بعد العلا 2021 لكنها تضخم التغطيات الغربية الناقدة؛ ومنصات وكتّاب سعوديون ظهر لديهم نقد تنافسي غير مباشر أو علني منذ 2023–2026)، وصحافة عدائية شرسة (<strong>الجزائر</strong> <em>الشروق</em> و<em>الخبر</em> منذ 2023، إعلام <strong>محور المقاومة</strong>، وصحافة <strong>معسكر الجيش السوداني</strong>).</li>
+        </ul>
+
+        <h3>4. أفريقيا وأمريكا اللاتينية ووكالات الأنباء العالمية</h3>
+        <ul>
+          <li><strong>أفريقيا (القارة الأكثر استقطاباً):</strong> ترحيب واسع في صحف <strong>إثيوبيا، كينيا، رواندا، أنغولا، السنغال، والمغرب</strong> بالاستثمارات في الموانئ والطاقة والتعدين؛ مقابل هجوم شرس في صحف <strong>السودان</strong> (<em>Sudan Tribune</em>، <em>Ayin Network</em>)، و<strong>الصومال</strong> (ملف صوماليلاند والموانئ)، والصحافة الاستقصائية في <strong>جنوب أفريقيا</strong> (<em>Daily Maverick</em>، <em>Mail &amp; Guardian</em> حول عائلة غوبتا سابقاً وملف الذهب والسودان حالياً).</li>
+          <li><strong>أمريكا اللاتينية:</strong> صحف البرازيل والأرجنتين والمكسيك (<em>Folha de S.Paulo</em>، <em>O Globo</em>، <em>Clarín</em>) إيجابية ومحايدة اقتصادياً (الأمن الغذائي و<strong>BRICS</strong>)، باستثناء <strong>كولومبيا</strong> حيث نشرت منصة <em>La Silla Vacía</em> تحقيقات مؤثرة حول تجنيد مقاتلين كولومبيين في الصراعات الإقليمية.</li>
+          <li><strong>وكالات الأنباء العالمية الكبرى:</strong> <strong>Reuters</strong> هي الأكثر إيلاماً سياسياً بتحقيقاتها (<em>Project Raven</em> وملف السودان)، و<strong>Bloomberg</strong> هي الأقرب اقتصادياً للثورة المالية والتقنية في دبي وأبوظبي، فيما تلتزم <strong>AFP</strong> و<strong>AP</strong> بالتغطية المتوازنة مع إبراز تقارير الأمم المتحدة والمنظمات الحقوقية.</li>
+        </ul>
+      </section>
+
+      <!-- Section 4 -->
+      <section class="card" id="sec4">
+        <h2>رابعاً: المحطات الزمنية السبع التي غيّرت التوجه الصحفي نحو السلبية</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-year">1. 2015–2019 — حرب اليمن والربيع العربي المضاد</div>
+            بداية تحوّل الصحافة الليبرالية الغربية (<em>NYT</em>، <em>WaPo</em>، <em>Guardian</em>) من صورة «دبي التجارية» إلى صورة «إسبرطة الصغيرة» ذات التدخل العسكري والإقليمي الواسع.
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2. 2019–2021 — محاكم لندن والتجسس السيبراني</div>
+            أحكام المحكمة العليا البريطانية في قضية الأميرة هيا والأميرة لطيفة، بالتوازي مع تقارير <em>Project Raven</em> وبرنامج <em>Pegasus</em>.
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">3. 2020 — الاتفاقات الإبراهيمية (انقسام اليمين واليسار)</div>
+            رفعت رصيد الإمارات بقوة لدى اليمين الأمريكي والبريطاني والإسرائيلي، لكنها عمّقت خصومة اليسار التقدمي والمنصات المناصرة لفلسطين.
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">4. 2022–2024 — العقوبات الروسية، COP28، وملف G42/الصين</div>
+            تدفق الأموال الروسية حرّك الصحافة الاقتصادية (<em>FT</em>، <em>WSJ</em>)، واستضافة <em>COP28</em> أشعلت حملة مناخية شرسة في <em>الغارديان</em> و<em>نيويورك تايمز</em>، فيما أثار ملف <em>G42</em> والصين قلق صقور واشنطن قبل التسويات التكنولوجية.
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">5. يوليو 2023–2026 — تسريبات «أسرار أبوظبي» في أوروبا</div>
+            قلبت الصحافة الاستقصائية في فرنسا وألمانيا وسويسرا وبلجيكا والنمسا ضد النفوذ الإماراتي وفتحت تحقيقات قضائية أوروبية.
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">6. أواخر 2023–2024 وتجددها في أكتوبر 2026 — صفقة التليغراف (RedBird IMI)</div>
+            التحوّل الأخطر في بريطانيا؛ كسرت خطاً أحمر لدى اليمين المحافظ (<em>التليغراف</em>، <em>السبيكتاتور</em>، <em>التايمز</em>)، وأدت لقانون حظر ملكية الدول الأجنبية للصحف، وتجدد الجدل مع تقارير <strong>Ofcom</strong> في أكتوبر 2026.
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">7. 2023–2026 — حرب السودان (التحوّل الأشمل والأقسى سمعةً)</div>
+            وحّد التحقيقات النقدية في اليسار والوسط وأجزاء من اليمين الغربي وأفريقيا، وامتد أثره إلى الرياضة والبرلمانات والأمم المتحدة.
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5 -->
+      <section class="card" id="sec5">
+        <h2>خامساً: أخطر 5 تحقيقات استقصائية عالمية في العقد الأخير</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>التحقيق</th>
+                <th>الجهة والسنة</th>
+                <th>الأثر الاستراتيجي على الصورة الدولية</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>1</strong></td>
+                <td><strong>Project Raven</strong></td>
+                <td><em>Reuters</em> (2019، تداعيات 2021)</td>
+                <td>كرّس في الإعلام التقني والأمني الأمريكي صورة «الدولة المراقِبة» وأدى لغرامات أمريكية ضد عملاء NSA سابقين.</td>
+              </tr>
+              <tr>
+                <td><strong>2</strong></td>
+                <td><strong>بيغاسوس وأحكام محاكم لندن</strong></td>
+                <td><em>Forbidden Stories / Guardian / WaPo</em> (2019–2021)</td>
+                <td>أحدث شرخاً عميقاً لدى الرأي العام البريطاني والأوروبي بسبب الطابع الإنساني والعائلي للقضية.</td>
+              </tr>
+              <tr>
+                <td><strong>3</strong></td>
+                <td><strong>Abu Dhabi Secrets</strong></td>
+                <td><em>Mediapart / شبكة EIC</em> (13 وسيلة أوروبية، 2023–2026)</td>
+                <td>أضرّ بالصورة داخل مؤسسات الاتحاد الأوروبي وفتح تحقيقات قضائية في سويسرا وفرنسا واستدعاءات دبلوماسية.</td>
+              </tr>
+              <tr>
+                <td><strong>4</strong></td>
+                <td><strong>Dubai Unlocked</strong></td>
+                <td><em>OCCRP / E24 النرويجية</em> (~75 وسيلة عالمية، مايو 2024)</td>
+                <td>روّج لوصف دبي بـ«ملاذ الأموال المشبوهة» رغم الإصلاحات المالية وخروج الإمارات من القائمة الرمادية لـ <strong>FATF</strong> في 2024.</td>
+              </tr>
+              <tr>
+                <td><strong>5</strong></td>
+                <td><strong>تحقيقات حرب السودان وتشاد</strong></td>
+                <td><em>NYT (بوليتزر 2025) / WaPo / Guardian / Reuters</em> (2023–2026)</td>
+                <td><strong>الأشد تأثيراً على الإطلاق؛</strong> حوّل النقد من «حقوق داخلية» إلى «اتهامات بتمويل حرب كبرى» (وهو ما تنفيه أبوظبي رسمياً)، وخلق ضغطاً في الكونغرس ولندن وحملات ضد «الغسيل الرياضي».</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 6 -->
+      <section class="card" id="sec6">
+        <h2>سادساً: تصنيف أهم الكتّاب والصحفيين (الأشرس سلباً مقابل الداعمين إيجاباً)</h2>
+        <div class="split-grid">
+          <div class="split-box neg">
+            <h4>أبرز الأقلام الأشد نقداً وشراسةً (سلباً)</h4>
+            <ul>
+              <li><strong>كتّاب رأي أيديولوجيون وسياسيون:</strong> <strong>ديفيد هيرست</strong> (<em>MEE</em>)، <strong>نسرين مالك</strong> (<em>The Guardian</em> — الأشرس حالياً في الصحافة البريطانية السائدة)، <strong>بيتر أوبورن</strong>، <strong>أوين جونز</strong>، <strong>إيشان ثارور</strong> (<em>WaPo</em>)، و<strong>تسفي بارئيل</strong> (<em>Haaretz</em>).</li>
+              <li><strong>صحفيون استقصائيون أشد تأثيراً:</strong> <strong>ديكلان والش</strong> (<em>NYT</em> — بوليتزر 2025)، <strong>يان فيليبين</strong> و<strong>أنتون روجيه</strong> (<em>Mediapart</em>)، <strong>باتريك وينتور</strong> و<strong>داميان كارينغتون</strong> (<em>Guardian</em>)، و<strong>أندرو إنجلاند</strong> (<em>FT</em>).</li>
+              <li><strong>كتّاب يمين انقلبوا ظرفياً بحدة:</strong> <strong>تشارلز مور</strong> و<strong>فريزر نيلسون</strong> في معركة منع استحواذ أبوظبي على <em>التليغراف</em> و<em>السبيكتاتور</em>.</li>
+            </ul>
+          </div>
+          <div class="split-box pos">
+            <h4>أبرز الأصوات الداعمة والبراغماتية (إيجاباً)</h4>
+            <ul>
+              <li><strong>توماس فريدمان (<em>NYT</em>):</strong> يرى الإمارات ركيزة معسكر «التحديث والاعتدال» في الشرق الأوسط.</li>
+              <li><strong>بريت ستيفنز (<em>NYT</em>)</strong> و<strong>والتر راسل ميد (<em>WSJ</em>)</strong> و<strong>إيلي ليك:</strong> إشادة بالاتفاقات الإبراهيمية والجرأة الاستراتيجية.</li>
+              <li><strong>كون كوغلين (<em>The Telegraph</em>):</strong> من أبرز المدافعين في بريطانيا عن الشراكة الأمنية والعسكرية مع أبوظبي.</li>
+              <li><strong>ديفيد إغناتيوس (<em>WaPo</em>)</strong> و<strong>جورج مالبرونو (<em>Le Figaro</em>):</strong> واقعية استراتيجية متوازنة تقدّر البراغماتية والنجاح الاقتصادي.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7 -->
+      <section class="card" id="sec7">
+        <h2>سابعاً: مراكز الفكر العالمية (Think Tanks)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>المدرسة الفكرية</th>
+                <th>أبرز المراكز</th>
+                <th>النظرة السائدة</th>
+                <th>الإيجابي مقابل السلبي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>البراغماتية / الاستراتيجية الداعمة</strong></td>
+                <td><strong>Atlantic Council</strong>، <strong>WINEP</strong>، <strong>Hudson</strong>، <strong>FDD</strong>، <strong>ORF</strong> (الهند)، <strong>Valdai</strong> (روسيا)، <strong>CICIR</strong> (الصين)</td>
+                <td><span class="tag tag-pos">قوة متوسطة طموحة</span> شريك محوري في التقنية والأمن والتجارة.</td>
+                <td><strong>إيجاباً:</strong> ريادة الذكاء الاصطناعي (تقرير المجلس الأطلسي مايو 2026)، الاتفاقات الإبراهيمية، <em>IMEC</em> و<em>BRICS</em>. <strong>سلباً:</strong> تحفظ الصقور الأمريكيين عند ملف الصين/روسيا فقط.</td>
+              </tr>
+              <tr>
+                <td><strong>المؤسسية المتوازنة / الحذرة</strong></td>
+                <td><strong>CSIS</strong>، <strong>AGSIW</strong>، <strong>MEI</strong>، <strong>IISS</strong>، <strong>Brookings</strong>، <strong>Carnegie</strong></td>
+                <td><span class="tag tag-mix">نموذج تنموي يغامر جيوسياسياً</span></td>
+                <td><strong>إيجاباً:</strong> الكفاءة الحكومية والصناديق السيادية. <strong>سلباً:</strong> مخاطر التنافس الخليجي، هشاشة التوازن الدولي، وغياب التعددية السياسية.</td>
+              </tr>
+              <tr>
+                <td><strong>الناقدة للصراعات واللوبيات</strong></td>
+                <td><strong>Chatham House</strong>، <strong>ECFR</strong>، <strong>SWP</strong>، <strong>IFRI</strong>، <strong>International Crisis Group</strong>، <strong>Quincy Institute</strong></td>
+                <td><span class="tag tag-neg">قوة متدخلة توظف المال للنفوذ</span></td>
+                <td><strong>سلباً بقوة:</strong> تقارير <em>مجموعة الأزمات</em> و<em>تشاتام هاوس</em> حول السودان واليمن وليبيا، وهجوم <em>معهد كوينسي</em> على صفقات السلاح وتمويل مراكز الأبحاث في واشنطن.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 8 -->
+      <section class="card" id="sec8">
+        <h2>ثامناً: منظمات المجتمع المدني العالمية (Civil Society &amp; NGOs)</h2>
+        <h3>1. منظمات حقوق الإنسان والمساءلة (نظرة سلبية وحادة ومستمرة)</h3>
+        <ul>
+          <li><strong>Human Rights Watch و Amnesty International:</strong> توثيق وهجوم مستمر على جبهتين:
+            <ul>
+              <li><strong>الداخل:</strong> محاكمة <strong>«الإمارات 84» (UAE84)</strong> (تأييد أحكام المؤبد و10–15 عاماً في مارس 2025 وشملت الناشط أحمد منصور)، وبرامج «المناصحة»، وقوائم الإرهاب (يناير 2025)، وتسليم عبد الرحمن القرضاوي (يناير 2025)، وأوضاع العمالة الوافدة.</li>
+              <li><strong>الخارج:</strong> تقارير ثقيلة حول حرب السودان (منها تقرير العفو الدولية أواخر 2024 وتقرير هيومن رايتس ووتش في ديسمبر 2026 حول تدريب وتوجيه مقاتلين).</li>
+            </ul>
+          </li>
+          <li><strong>مؤشرات الحريات (<em>Freedom House</em>، <em>CIVICUS</em>، <em>RSF</em>، <em>PEN International</em>):</strong> تصنّف الفضاء المدني وحرية الصحافة كـ«مغلق / غير حر» (المرتبة ~160 من 180 في حرية الصحافة).</li>
+          <li><strong>منظمات المساءلة المالية والحملات المتخصصة:</strong> <strong>Transparency International</strong>، <strong>C4ADS</strong>، <strong>The Sentry</strong> (شريكة <em>Dubai Unlocked</em> وحملات الضغط في الكونغرس وعلى NBA حول السودان)، <strong>MENA Rights Group</strong>، <strong>GCHR</strong>، <strong>FairSquare</strong>، و<strong>Detained in Dubai</strong>.</li>
+        </ul>
+
+        <h3>2. المنتديات والمنظمات الاقتصادية والخيرية (نظرة إيجابية للغاية)</h3>
+        <p>
+          في المقابل، تنظر المنظمات والمنتديات الاقتصادية والتنموية والخيرية العالمية — مثل <strong>المنتدى الاقتصادي العالمي (WEF — دافوس)</strong>، <strong>معهد ميلكن (Milken Institute)</strong>، و<strong>مؤسسة غيتس الخيرية</strong> (مبادرات القضاء على شلل الأطفال والأمراض المدارية) — إلى الإمارات بوصفها <strong>شريكاً سخياً ونموذجاً عالمياً للابتكار والتنظيم والعمل الخيري</strong>.
+        </p>
+      </section>
+
+      <!-- Section 9 -->
+      <section class="card" id="sec9">
+        <h2>تاسعاً: منظومة الأمم المتحدة ومحاكم العدل الدولية وحقوق الإنسان</h2>
+        <p>تتجلى داخل المنظومة الأممية <strong>أوضح مفارقة مؤسسية</strong> في تعامل العالم مع الإمارات:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>الهيئة / المنظومة</th>
+                <th>الموقف والتقييم السائد</th>
+                <th>أبرز الوقائع والأحداث حتى نهاية 2026</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>محكمة العدل الدولية (ICJ — لاهاي)</strong></td>
+                <td><span class="tag tag-mix">حكم إجرائي لصالح الإمارات وسط جدل حقوقي</span></td>
+                <td>في <strong>5 مايو 2025</strong>، شطبت المحكمة دعوى السودان ضد الإمارات (اتفاقية الإبادة الجماعية) <strong>لعدم الاختصاص القضائي الواضح</strong> بسبب تحفظ الإمارات المسبق على المادة التاسعة. اعتبرته أبوظبي انتصاراً قانونياً، بينما رأت منظمات وفقهاء قانون أنه شطب إجرائي لم يبتّ في جوهر الاتهامات.</td>
+              </tr>
+              <tr>
+                <td><strong>المحكمة الجنائية الدولية (ICC)</strong></td>
+                <td><span class="tag tag-mix">غياب ولاية تلقائية مع ضغط حقوقي</span></td>
+                <td>الإمارات ليست طرفاً في نظام روما الأساسي؛ التحقيقات الجارية تركز على دارفور بموجب إحالة 2005، وسط مطالبات حقوقية بفحص الشبكات الخارجية دون توجيه اتهامات لمسؤولين إماراتيين.</td>
+              </tr>
+              <tr>
+                <td><strong>مجلس الأمن ولجان الخبراء (UN Panel of Experts)</strong></td>
+                <td><span class="tag tag-neg">سلبي / مصدر ضغط دبلوماسي حاد</span></td>
+                <td>تقارير وتسريبات <strong>لجنة خبراء الأمم المتحدة المعنية بالسودان (2024–2026)</strong> (وسابقاً اليمن) شكلت أخطر مادة نقدية أممية، وأثارت توترات دبلوماسية في مجلس الأمن ومع بريطانيا حتى أواخر 2026.</td>
+              </tr>
+              <tr>
+                <td><strong>مجلس حقوق الإنسان والمقررون الخاصون (UNHRC / OHCHR)</strong></td>
+                <td><span class="tag tag-mix">نقد حقوقي × حضور دبلوماسي فاعل</span></td>
+                <td>انتقادات متكررة من المقررين الخاصين والفريق العامل المعني بالاحتجاز التعسفي (<strong>WGAD</strong>) حول <strong>UAE84</strong> والمناصحة وتسليم المعارضين؛ يقابلها حضور دبلوماسي نشط وإشادات بتمكين المرأة والتسامح الديني.</td>
+              </tr>
+              <tr>
+                <td><strong>الوكالات الإنسانية والإنمائية والتقنية (UNHCR, WFP, WHO, UNDP, UNDESA, WIPO, UNFCCC)</strong></td>
+                <td><span class="tag tag-pos">إيجابي للغاية / شريك استراتيجي ذهبي</span></td>
+                <td>تستضيف دبي <strong>المدينة العالمية للخدمات الإنسانية (IHC)</strong> (أكبر مركز لوجستي أممي للإغاثة بالعالم)؛ وتُصنّف الإمارات بين أكبر المانحين الإنسانيين عالمياً؛ وتتصدر إقليمياً في <strong>UNDP</strong> (17 عالمياً في التنمية البشرية)، و<strong>UNDESA</strong> (5 عالمياً في الحكومة الإلكترونية 2026)، و<strong>WIPO</strong> (25 في الابتكار 2026)، مع إشادة <strong>UNFCCC</strong> بتمرير «اتفاق الإمارات» في <em>COP28</em>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 10 -->
+      <section class="card" id="sec10">
+        <h2>عاشراً: انعكاس صورة الإمارات في عيون العالم (الخلاصة الميدانية 2026)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>الشريحة العالمية</th>
+                <th>النظرة الغالبة</th>
+                <th>المحرّك الأساسي للصورة</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>المستثمرون ومديرو الصناديق وقطاع التكنولوجيا</strong></td>
+                <td><span class="tag tag-pos">إيجابية جداً (85%+)</span></td>
+                <td>الاستقرار، الضرائب، سرعة القرار، الصناديق السيادية، والذكاء الاصطناعي.</td>
+              </tr>
+              <tr>
+                <td><strong>السياح والمقيمون (أوروبا، آسيا، روسيا)</strong></td>
+                <td><span class="tag tag-pos">إيجابية جداً</span></td>
+                <td>الأمان العالمي الأول (<em>غالوب 2026</em>: 96%)، البنية التحتية، وجودة الحياة.</td>
+              </tr>
+              <tr>
+                <td><strong>الجمهور والصحافة في آسيا (الهند، الصين، شرق آسيا)</strong></td>
+                <td><span class="tag tag-pos">إيجابية للغاية</span></td>
+                <td>الفرص الاقتصادية، التجارة، وعدم تسييس العلاقات بالملف الحقوقي.</td>
+              </tr>
+              <tr>
+                <td><strong>النخب السياسية والصحفية والحقوقية في الغرب</strong></td>
+                <td><span class="tag tag-neg">سلبية / ريبة متصاعدة</span></td>
+                <td>ملف السودان، سجل حرية الصحافة (~160/180)، النفوذ الأجنبي (التليغراف/أسرار أبوظبي)، والعلاقة مع روسيا والصين.</td>
+              </tr>
+              <tr>
+                <td><strong>الرأي العام العربي والأفريقي</strong></td>
+                <td><span class="tag tag-mix">مزدوجة بشدة</span></td>
+                <td>تتصدر طموح الشباب العربي للعمل والعيش (<em>استطلاع الشباب العربي</em>)، مقابل غضب سياسي حاد في مناطق التوتر (السودان، الصومال، الجزائر، وأنصار القضية الفلسطينية).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout">
+          <strong>الخاتمة الاستراتيجية:</strong> تقف دولة الإمارات في نهاية عام <strong>2026</strong> أمام معادلة سمعة دولية فريدة؛ فقد نجحت بامتياز في بناء <strong>«درع اقتصادي وتقني وإنساني وحياتي»</strong> جعلها ضمن <strong>أكبر 10 قوى ناعمة في العالم</strong> والوجهة الأولى للاستثمار والعمل والأمان في الإقليم وجزء واسع من العالم. غير أن <strong>التحدي الاستراتيجي الأكبر لصورتها المستقبلية</strong> لم يعد يأتي من صحف اليسار التقليدية وحدها، بل من <strong>تحوّل التحقيقات الاستقصائية العابرة للحدود وتقارير الخبراء الدوليين</strong> (خصوصاً في ملف السودان وملفات النفوذ في أوروبا) إلى أداة ضغط بدأت تمسّ دوائر <strong>اليمين الغربي، والرياضة، والاستحواذات الدولية، والترشيحات الأممية</strong>.
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer>
+    تقرير استراتيجي شامل حول صورة دولة الإمارات العربية المتحدة في عيون العالم (2015–2026) • أُعدّ في ديسمبر 2026
+  </footer>
+
+  <script>
+    const themeBtn = document.getElementById('themeBtn');
+    const copyLinkBtn = document.getElementById('copyLinkBtn');
+
+    themeBtn.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      const isDark = document.documentElement.classList.contains('dark');
+      themeBtn.textContent = isDark ? 'الوضع الفاتح' : 'الوضع الداكن';
+    });
+
+    copyLinkBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        copyLinkBtn.textContent = 'تم نسخ الرابط ✓';
+        setTimeout(() => { copyLinkBtn.textContent = 'نسخ رابط التقرير'; }, 2000);
+      } catch {
+        prompt('انسخ رابط التقرير:', window.location.href);
+      }
+    });
+  </script>
+</body>
+</html>
